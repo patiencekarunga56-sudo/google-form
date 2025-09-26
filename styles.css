@@ -1,0 +1,151 @@
+        /* 
+        #f0f4f9 --- background
+        #0b57d0 ---- button
+        #2c6dd6 ----- p and link */
+/* ---------resetting----------------------------------- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ----anchor tags and my links and button----- */
+a{
+    text-decoration: none;
+    color:  rgb(38, 109, 223);
+}
+img{
+    position: relative;
+    width: 100%;
+}
+button{
+    cursor: pointer;
+}
+/* body and main setup */
+body{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.main{
+    position: relative;
+    padding: 150px 250px;
+    width: 100%;
+    height: 100vh;
+    background-color:    #f0f4f9;
+}
+.container{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.top{
+    position: relative;
+    border-radius: 25px;
+    width: 100%;
+    height: 550px;
+    background: white;
+    display: flex;
+    padding: 50px;
+}
+.left{
+    position: relative;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.left-image{
+    position: relative;
+    width: 60px;
+    height: 60px;
+}
+.left-head{
+    font-size: 40px;
+}
+.right{
+    position: relative;
+    width: 50%;
+}
+.right-form{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.right-form-input{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin-bottom: 15px;
+    padding: 0 20px;
+    font-size: 20px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+.right-form label{
+    margin-bottom: 20px;
+}
+.right-form-input:focus{
+    outline: 2px solid  rgb(38, 109, 223);
+}
+.alternative-p{
+    position: relative;
+    margin-top:20px;
+    margin-bottom:20px;
+    font-size: 14px;
+    color: gray;
+}
+.buttons{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 80px;
+    gap: 50px;
+}
+.button1{
+    cursor: pointer;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+.button2{
+    width: 100px;
+    height: 50px;
+    font-weight: 600;
+    color: white;
+    background-color:  #0b57d0 ;
+    border: none;
+    border-radius: 50px;
+}
+.bottom{
+    position: relative;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+}
+.bottom .left select{
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    padding: 0 10px;
+    background: none;
+}
+select:focus{
+    outline: 2px solid  rgb(38, 109, 223);
+}
+
+.bottom-right{
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+.bottom-right p{
+ margin-right: 20px;
+ font-size: 14px;
+}
